@@ -6,8 +6,8 @@ const App = () => {
   return (
     <Grid
       templateAreas={{
-        base: `"nav" " menu"`,
-        lg: `"nav nav" "aside menu"`,
+        base: `"nav" " main"`,
+        lg: `"nav nav" "aside main"`,
       }}
     >
       <GridItem area="nav">
