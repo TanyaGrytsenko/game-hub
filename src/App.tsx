@@ -25,7 +25,10 @@ const App = () => {
       <Show above="lg">
         <GridItem area="aside" paddingX={4}>
           {/* causes to rerender so in the next genre we will pass the selected genre to the game grid*/}
-          <GenreList onSelectGenre={(genre) => setSelectedGenre(genre)} />
+          <GenreList
+            selectedGenre={selectedGenre}
+            onSelectGenre={(genre) => setSelectedGenre(genre)}
+          />
         </GridItem>
       </Show>
       <GridItem area="main">
