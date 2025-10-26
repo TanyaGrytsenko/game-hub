@@ -27,7 +27,7 @@ const App = () => {
       }}
       templateColumns={{
         base: "1fr",
-        lg: "300px 1fr",
+        lg: "240px 1fr",
       }}
     >
       <GridItem area="nav">
@@ -45,7 +45,7 @@ const App = () => {
         </GridItem>
       </Show>
       <GridItem area="main">
-        <Box paddingLeft={2}>
+        <Box paddingLeft={5}>
           <GameHeading gameQuery={gameQuery} />
           <Flex marginBottom={5}>
             <Box marginRight={5}>
