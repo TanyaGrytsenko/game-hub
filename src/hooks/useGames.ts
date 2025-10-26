@@ -24,7 +24,8 @@ const useGames = (gameQuery:GameQuery) =>
       {
         genres: gameQuery.genre?.id,
         platforms: gameQuery.platform?.id,
-        ordering: gameQuery.sortOrder
+        ordering: gameQuery.sortOrder,
+        search:gameQuery.searchText
       }
     }, [gameQuery]);
 // games hook passes the selected genre as a query string parameter to the data hook
