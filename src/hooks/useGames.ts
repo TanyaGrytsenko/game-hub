@@ -1,6 +1,5 @@
 import { GameQuery } from "../App";
 import useData from "./useData";
-import { Genre } from "./useGenres";
 
 export interface Platform{
   id: number;
@@ -24,7 +23,8 @@ const useGames = (gameQuery:GameQuery) =>
       params:
       {
         genres: gameQuery.genre?.id,
-        platforms: gameQuery.platform?.id
+        platforms: gameQuery.platform?.id,
+        ordering: gameQuery.sortOrder
       }
     }, [gameQuery]);
 // games hook passes the selected genre as a query string parameter to the data hook
