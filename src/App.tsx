@@ -1,4 +1,4 @@
-import { Box, Flex, Grid, GridItem, Show } from "@chakra-ui/react";
+import { Box, Flex, Grid, GridItem } from "@chakra-ui/react";
 import NavBar from "./components/NavBar";
 import GameGrid from "./components/GameGrid";
 import GenreList from "./components/GenreList";
@@ -35,15 +35,17 @@ const App = () => {
           onSearch={(searchText) => setGameQuery({ ...gameQuery, searchText })}
         />
       </GridItem>
-      <Show above="lg">
-        <GridItem area="aside" paddingX={4}>
-          {/* causes to rerender so in the next genre we will pass the selected genre to the game grid*/}
-          <GenreList
-            selectedGenre={gameQuery.genre}
-            onSelectGenre={(genre) => setGameQuery({ ...gameQuery, genre })}
-          />
-        </GridItem>
-      </Show>
+      <GridItem
+        area="aside"
+        paddingX={4}
+        display={{ base: "none", lg: "block" }}
+      >
+        {/* causes to rerender so in the next genre we will pass the selected genre to the game grid*/}
+        <GenreList
+          selectedGenre={gameQuery.genre}
+          onSelectGenre={(genre) => setGameQuery({ ...gameQuery, genre })}
+        />
+      </GridItem>
       <GridItem area="main">
         <Box paddingLeft={5}>
           <GameHeading gameQuery={gameQuery} />
